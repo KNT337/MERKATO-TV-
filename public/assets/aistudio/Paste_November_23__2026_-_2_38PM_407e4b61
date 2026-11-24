@@ -1,0 +1,1025 @@
+# PROJECT: MERKATO TV SHOPPING – COMPLETE E-COMMERCE WEBSITE
+
+## 1. PROJECT INTRODUCTION
+
+I want you to create a complete, professional, modern, and fully functional e-commerce website for a television-broadcast home shopping business in Ethiopia.
+
+The business name is:
+
+**መርካቶ ቲቪ ገበያ**
+
+**English Name: Merkato TV Shopping**
+
+Our business model is inspired by international home shopping television networks such as QVC and HSN, but our website must be designed specifically for Ethiopian customers and the Ethiopian market.
+
+We are a mainstream television media business. Our website will work together with our television broadcasts to allow viewers to discover products, watch product demonstrations, scan QR codes displayed on television, and purchase products directly through our website.
+
+I want a professional e-commerce platform, not just a simple informational website or a static design.
+
+The website should feel like a combination of:
+- A professional television shopping network.
+- A modern online shopping marketplace.
+- A trusted Ethiopian retail brand.
+- A simple and convenient mobile shopping experience.
+
+The most important objectives are simplicity, trust, professional appearance, excellent product presentation, and easy purchasing.
+
+**IMPORTANT: Build the actual working website, not just a visual mockup.**
+
+---
+
+# 2. BRAND IDENTITY AND DESIGN SYSTEM
+
+## Official Brand Logo
+
+I have uploaded our official Merkato TV logo.
+
+Use the uploaded logo as the official brand identity throughout the website.
+
+Important logo instructions:
+- Use the uploaded logo without changing its original design.
+- Do not recreate, distort, stretch, or replace the logo.
+- Maintain its original proportions.
+- Place it professionally in the website header.
+- Use an appropriate version against the background.
+- Make sure the logo is clearly visible on desktop and mobile devices.
+
+The official brand name must appear as:
+
+መርካቶ ቲቪ ገበያ
+
+Merkato TV Shopping
+
+## Brand Colors
+
+Our primary brand color is ORANGE.
+
+You must preserve orange as the main brand identity. Do not replace it with blue, green, or another primary color.
+
+Use this color system:
+
+- Primary Brand Orange: #F7941D
+- Deep Orange: #E87500
+- White: #FFFFFF
+- Deep Navy: #172D45
+- Light Background: #F7F8FA
+- Light Grey: #E8EBF0
+- Dark Text: #202633
+- Secondary Text: #6B7280
+
+Color application:
+
+- Orange: Main buttons, important actions, promotional labels, active navigation indicators, brand highlights, and important icons.
+- White: Main website background and product cards.
+- Deep Navy: Headings, footer, selected navigation elements, and text contrast.
+- Light Grey: Borders, dividers, secondary backgrounds, and input fields.
+- Deep Orange: Hover effects and selected promotional elements.
+
+Do not use too much orange everywhere. Maintain a balanced, premium, and clean appearance.
+
+## Overall Design Direction
+
+Use a clean, elegant, premium, modern e-commerce design.
+
+The design should be:
+- Minimalist.
+- Professional.
+- Spacious.
+- Easy to understand.
+- Visually attractive.
+- Consistent across all pages.
+- Mobile-first.
+- Suitable for a mainstream television shopping brand.
+
+Avoid:
+- Excessive colors.
+- Too many animations.
+- Unnecessary gradients.
+- Crowded product cards.
+- Oversized text.
+- Complicated navigation.
+- Too many pop-ups.
+- Unnecessary decorative elements.
+
+Use professional typography that supports both English and Amharic characters.
+
+Use a suitable Amharic font such as Noto Sans Ethiopic and a clean English font such as Inter.
+
+---
+
+# 3. WEBSITE DESIGN REFERENCE
+
+I have uploaded a reference screenshot of an e-commerce website layout.
+
+Use that first image as the main structural and layout inspiration.
+
+I particularly like the following elements:
+
+1. Logo on the upper-left side.
+2. Large search bar in the header.
+3. Account, Wishlist, and Cart icons on the upper-right side.
+4. A horizontal navigation menu.
+5. A left-side Browse Categories panel.
+6. A large promotional hero banner.
+7. A row of shopping benefits.
+8. Shop by Category section.
+9. Best Sellers product section.
+10. Clean product cards with prices and shopping buttons.
+
+Recreate this overall layout and improve it to fit the Merkato TV Shopping brand.
+
+IMPORTANT:
+
+Do not copy the blue color scheme from the reference image. Replace its blue identity with our official orange brand color.
+
+The final design should look like a professionally developed international e-commerce platform with its own unique Ethiopian television shopping identity.
+
+---
+
+# 4. WEBSITE NAVIGATION AND MAIN PAGES
+
+Create the following main pages and make sure every navigation link works.
+
+## PAGE 1: HOMEPAGE
+
+This is the most important page.
+
+The homepage should immediately communicate that Merkato TV Shopping is an Ethiopian television shopping and online shopping platform.
+
+### Header
+
+Create a professional header containing:
+
+- Official Merkato TV logo.
+- Large product search bar.
+- Account icon.
+- Wishlist icon.
+- Shopping cart icon with item counter.
+- Language selector: English / አማርኛ.
+
+### Main Navigation
+
+Include:
+
+- Home
+- Shop
+- Live TV
+- Today's Deals
+- New Arrivals
+- Best Sellers
+- Track Order
+- Contact Us
+
+### Left Sidebar: Browse Categories
+
+Display product categories with simple icons.
+
+Suggested categories:
+
+- Electronics
+- Home Appliances
+- Kitchen & Dining
+- Home & Living
+- Fashion
+- Beauty & Personal Care
+- Health & Wellness
+- Sports & Outdoors
+- Baby & Kids
+- Automotive
+- Books & Stationery
+- Other Products
+
+Include a View All Categories option.
+
+### Hero Banner
+
+Create a large, professional promotional hero banner.
+
+The banner should support:
+- High-quality product photography.
+- Promotional headline.
+- Short description.
+- Shop Now button.
+- Optional Watch Live button.
+- Multiple promotional slides.
+
+Example headline:
+
+"Discover. Shop. Enjoy."
+
+Supporting text:
+
+"Your favorite products, demonstrated on TV and delivered to your doorstep."
+
+Use professional product photography and orange brand accents.
+
+### Shopping Benefits Section
+
+Create four small benefit cards:
+
+1. Trusted Products
+2. Convenient Payments
+3. Reliable Delivery
+4. Customer Support
+
+Do not advertise services or guarantees that have not been configured by the business.
+
+### Shop by Category
+
+Create attractive image-based category cards.
+
+### Today's Featured Products
+
+Display selected products with:
+- Product image.
+- Product name.
+- Current price.
+- Discount price where applicable.
+- Product rating where available.
+- Add to Cart button.
+
+### Best Sellers
+
+Show popular products in a professional product grid.
+
+### Featured TV Shopping Products
+
+This section should highlight products currently being promoted on television.
+
+Each product should include a label such as "Featured on Merkato TV."
+
+### Today's Special Offers
+
+Create an attractive promotional section.
+
+### How It Works
+
+Explain the shopping process in four simple steps:
+
+1. Watch our TV shopping program.
+2. Discover the product.
+3. Scan the QR code or visit our website.
+4. Order your product and receive delivery.
+
+### Footer
+
+Include:
+- About Merkato TV.
+- Customer Support.
+- Contact Information.
+- Delivery Information.
+- Return and Refund Policy.
+- Privacy Policy.
+- Terms and Conditions.
+- Social Media Links.
+
+---
+
+## PAGE 2: LIVE TV PAGE
+
+This page is a major part of our business identity.
+
+Create a professional Live TV shopping experience.
+
+Include:
+
+- Large video player.
+- LIVE indicator.
+- Channel name: Merkato TV Shopping.
+- Current program title.
+- Current presenter information.
+- Current featured product.
+- Product price.
+- Buy Now button.
+- Scan QR Code instruction.
+- Upcoming program schedule.
+- Previously broadcast shopping programs.
+
+The video player should support integration with a real streaming source through a configurable HLS or compatible video stream URL.
+
+Do not invent a live stream URL.
+
+If no stream URL is configured, display an attractive placeholder with a message such as "Our live shopping broadcast will be available here."
+
+### Live Product Demonstration
+
+When a presenter demonstrates a product, display the corresponding product information next to or below the video.
+
+Show:
+- Product image.
+- Product name.
+- Price.
+- Product description.
+- Availability.
+- Buy Now button.
+- QR Code.
+
+Customers must be able to purchase the demonstrated product without leaving the Live TV page.
+
+---
+
+## PAGE 3: SHOP / ALL PRODUCTS
+
+Create a professional product listing page.
+
+Include:
+
+- Product search.
+- Category filters.
+- Price filters.
+- Brand filters.
+- Availability filters.
+- Sorting options.
+- Product grid.
+- Pagination or Load More.
+
+Each product card must show:
+- Product image.
+- Product name.
+- Price in Ethiopian Birr (ETB).
+- Discount information where applicable.
+- Rating and reviews where available.
+- Add to Cart.
+- Wishlist button.
+
+Make product cards consistent, attractive, and easy to understand.
+
+---
+
+## PAGE 4: PRODUCT DETAILS PAGE
+
+This is one of the most important pages because our television viewers will use it after scanning product QR codes.
+
+Every product must have its own unique product details page and permanent URL.
+
+For example:
+
+/product/product-name
+
+Each product page should include:
+
+### Product Information
+
+- Large product images.
+- Product name.
+- Product price in ETB.
+- Original price and discount where applicable.
+- Product description.
+- Detailed specifications.
+- Available colors and sizes.
+- Stock availability.
+- Product demonstration video.
+- Product benefits.
+- Warranty information.
+- Delivery information.
+- Return policy.
+- Customer ratings and reviews.
+
+### Purchase Options
+
+- Quantity selector.
+- Add to Cart.
+- Buy Now.
+- Wishlist.
+
+### Television Shopping Information
+
+If a product is featured on television, show:
+
+"Featured on Merkato TV Shopping."
+
+Include the relevant TV program or promotional information when available.
+
+### UNIQUE PRODUCT QR CODE SYSTEM — VERY IMPORTANT
+
+This is a core business requirement.
+
+Because we cannot conveniently display clickable website links during a television broadcast, we want viewers to scan QR codes displayed on their television screens.
+
+Therefore, EVERY product must automatically have its own unique QR code.
+
+Implement the following functionality:
+
+1. Automatically generate a unique QR code for every product.
+2. The QR code must contain the permanent URL of that specific product page.
+3. Scanning the QR code with a smartphone camera must open the exact product details page.
+4. The QR code must work on both Android and iPhone devices.
+5. QR codes must remain associated with the correct product.
+6. QR codes must continue working if the product description, images, or price are updated.
+7. QR codes must use the real production website domain, not a temporary development URL.
+8. Create a QR code preview on each product details page.
+9. Allow administrators to download the QR code as PNG and SVG.
+10. Allow administrators to print the QR code.
+11. Provide an option to download QR codes in high resolution for television broadcast graphics.
+12. Make the QR code large enough and clear enough to be scanned from a television screen.
+13. Include a short instruction such as "SCAN TO SHOP" or "SCAN THIS CODE TO ORDER."
+14. Include the product name or product identifier alongside the QR code.
+15. Provide a copy-product-link function.
+
+### QR Code Administration
+
+In the admin dashboard, provide a QR management feature.
+
+Administrators must be able to:
+
+- View each product's QR code.
+- Download QR codes individually.
+- Download QR codes in bulk.
+- Search QR codes by product name or product ID.
+- Regenerate a QR code if necessary.
+- Copy the product URL.
+- Print broadcast-ready QR graphics.
+
+IMPORTANT: Prefer permanent product URLs rather than temporary links or session URLs. If a QR code is regenerated, the existing product link should remain valid whenever possible.
+
+If the production domain has not been configured, create a centralized domain configuration setting. Do not generate QR codes that permanently encode a temporary Google AI Studio preview URL.
+
+### QR Code for Television Broadcasting
+
+Create a special broadcast-ready QR display.
+
+It should contain:
+- Product QR code.
+- Product name.
+- Product price.
+- "SCAN TO ORDER" instruction.
+- Merkato TV logo.
+- Orange and white brand colors.
+
+The graphic must be simple and readable when displayed on a television screen.
+
+The admin should be able to export this graphic as a high-resolution PNG.
+
+---
+
+## PAGE 5: PRODUCT CATEGORIES
+
+Create a dedicated categories page.
+
+Use attractive category images and simple navigation.
+
+Each category should open its own product listing page.
+
+Include the categories listed on the homepage.
+
+---
+
+## PAGE 6: TODAY'S DEALS / SPECIAL OFFERS
+
+Create a dedicated promotional page.
+
+Include:
+
+- Today's special products.
+- TV-exclusive offers.
+- Discounted products.
+- Bundle offers.
+- Seasonal offers.
+- Limited-time promotions.
+
+Show clear original and discounted prices.
+
+Only display genuine discounts and actual promotion expiry dates.
+
+---
+
+## PAGE 7: SHOPPING CART
+
+Create a fully functional shopping cart.
+
+Include:
+
+- Product images.
+- Product names.
+- Quantity adjustment.
+- Remove product.
+- Unit price.
+- Subtotal.
+- Estimated delivery fee.
+- Total amount.
+- Continue Shopping button.
+- Proceed to Checkout button.
+
+Keep the cart simple and easy to understand.
+
+---
+
+## PAGE 8: CHECKOUT
+
+Create a professional and simple checkout process.
+
+Collect:
+
+- Customer full name.
+- Phone number.
+- Alternative phone number (optional).
+- Region.
+- City.
+- Sub-city or district.
+- Specific delivery address.
+- Location instructions.
+- Payment method.
+
+Display:
+- Ordered products.
+- Quantities.
+- Subtotal.
+- Delivery fee.
+- Final total.
+
+Payment methods should be configurable for the Ethiopian market.
+
+Consider integration with:
+- Telebirr.
+- CBE Birr.
+- Chapa.
+- Other supported Ethiopian payment providers.
+- Cash on Delivery, if enabled by the administrator.
+
+Do not simulate successful payments or claim a real payment integration exists when it has not been configured.
+
+Provide clear order confirmation after successful order placement.
+
+Allow guest checkout without forcing customers to create an account.
+
+---
+
+## PAGE 9: CUSTOMER ACCOUNT
+
+Create a customer dashboard.
+
+Include:
+
+- Personal information.
+- My Orders.
+- Order Tracking.
+- Saved Addresses.
+- Wishlist.
+- Account Settings.
+- Password Management.
+- Logout.
+
+Make the account experience simple.
+
+---
+
+## PAGE 10: TRACK ORDER
+
+Create a dedicated order tracking page.
+
+Customers should be able to enter their order number and phone number to check their order status.
+
+Use these order statuses:
+
+1. Order Received.
+2. Order Confirmed.
+3. Preparing Order.
+4. Out for Delivery.
+5. Delivered.
+6. Cancelled.
+
+Show a clear visual progress tracker.
+
+Do not expose another customer's order information.
+
+---
+
+## PAGE 11: ABOUT US
+
+Create a professional About Us page introducing Merkato TV Shopping.
+
+Include:
+- Business introduction.
+- Our vision.
+- Our mission.
+- Our shopping experience.
+- Our television and online shopping concept.
+
+Use professional layouts and brand imagery.
+
+Do not invent company history, achievements, addresses, or statistics.
+
+---
+
+## PAGE 12: CONTACT AND CUSTOMER SUPPORT
+
+Include:
+
+- Customer service phone number.
+- WhatsApp contact.
+- Email.
+- Business address.
+- Contact form.
+- Business hours.
+- Frequently Asked Questions.
+- Delivery support.
+- Returns and complaints.
+
+Use editable business contact information.
+
+---
+
+# 5. ADMIN DASHBOARD
+
+Create a separate, secure administrator dashboard.
+
+The admin dashboard is essential because our team must manage products, orders, television promotions, and QR codes.
+
+Use a professional dashboard design.
+
+### Dashboard Overview
+
+Display:
+- Total Sales.
+- Total Orders.
+- Pending Orders.
+- Completed Orders.
+- Total Products.
+- Low Stock Products.
+- Best-Selling Products.
+- Recent Orders.
+- Sales Analytics.
+
+### Product Management
+
+Administrators must be able to:
+
+- Add new products.
+- Edit products.
+- Delete products.
+- Upload multiple product images.
+- Add product descriptions.
+- Set prices.
+- Set discount prices.
+- Manage product categories.
+- Manage inventory.
+- Set availability.
+- Mark products as featured.
+- Mark products as best sellers.
+- Mark products as TV featured.
+
+### QR Code Management
+
+Include the complete product QR management system described above.
+
+### Order Management
+
+Administrators must be able to:
+- View orders.
+- Search orders.
+- Confirm orders.
+- Update order status.
+- Cancel orders.
+- View customer delivery details.
+- Manage delivery information.
+
+### Live TV Management
+
+Administrators must be able to:
+- Configure the live video stream URL.
+- Set the current program title.
+- Set the presenter name.
+- Select the product currently being demonstrated.
+- Display that product on the Live TV page.
+- Add upcoming TV programs.
+- Manage recorded program links.
+
+### Promotions Management
+
+Allow administrators to:
+- Create special offers.
+- Set discount percentages or prices.
+- Set promotion dates.
+- Select featured products.
+- Manage homepage banners.
+
+### Customer Management
+
+Allow authorized administrators to view and manage customer records.
+
+### Reports
+
+Provide reports for:
+- Sales.
+- Orders.
+- Product performance.
+- Revenue.
+- Inventory.
+- Customer activity.
+
+### Staff Access
+
+Use role-based permissions.
+
+For example:
+- Super Administrator.
+- Product Manager.
+- Order Manager.
+- Customer Support.
+
+Protect administrative functions from public access.
+
+---
+
+# 6. ETHIOPIAN MARKET REQUIREMENTS
+
+This website is specifically for Ethiopia.
+
+Do not design it as if it were an American or European shopping website.
+
+### Currency
+
+Use Ethiopian Birr (ETB).
+
+Display prices consistently, for example:
+
+ETB 2,500
+
+Do not use US dollars as the default currency.
+
+### Languages
+
+Support two languages:
+
+1. English.
+2. Amharic (አማርኛ).
+
+Add a visible language switcher.
+
+The Amharic version must use proper Ethiopian characters and readable typography.
+
+Make the architecture ready for additional Ethiopian languages in the future.
+
+### Delivery
+
+Design delivery information for Ethiopian customers.
+
+Allow customers to enter:
+- Region.
+- City.
+- Sub-city.
+- Woreda or district where applicable.
+- Specific location.
+- Phone number.
+- Delivery instructions.
+
+Start with configurable delivery zones and delivery fees.
+
+### Payments
+
+Prepare the architecture for Ethiopian payment gateway integration.
+
+Keep payment provider settings configurable.
+
+### Customer Support
+
+Make phone and WhatsApp contact easily accessible.
+
+### Mobile Experience
+
+The website must work exceptionally well on mobile phones because many Ethiopian customers will access it through smartphones.
+
+Optimize the website for different screen sizes and slower internet connections.
+
+---
+
+# 7. TECHNICAL REQUIREMENTS
+
+Build a real, maintainable application.
+
+Recommended technology:
+
+- React.
+- TypeScript.
+- Next.js where supported by the development environment.
+- Tailwind CSS.
+- PostgreSQL or an appropriate database.
+- Secure authentication.
+- Cloud-based image storage.
+- QR code generation library.
+- HLS-compatible video player.
+
+If the environment does not support a particular technology, choose a compatible alternative and explain the decision.
+
+### Functional Requirements
+
+All buttons must work.
+
+All navigation links must work.
+
+Product search must work.
+
+Product filters must work.
+
+Cart operations must work.
+
+Product pages must load based on their product IDs or slugs.
+
+QR codes must open the correct product pages.
+
+Admin product creation must automatically create the product QR code.
+
+Order placement must work with a persistent data store.
+
+Order statuses must be updateable by authorized administrators.
+
+Do not create decorative buttons that do nothing.
+
+Do not use fake payment confirmations.
+
+Do not pretend that a real backend, payment gateway, or live broadcast integration is connected when it is not.
+
+### Data Management
+
+Use a proper data model for:
+
+- Products.
+- Categories.
+- Customers.
+- Orders.
+- Order Items.
+- Payments.
+- Inventory.
+- Product QR Codes.
+- Promotions.
+- TV Programs.
+- Live Stream Settings.
+- Reviews.
+- Administrators.
+
+Use secure validation and protect sensitive customer information.
+
+### Search Engine Optimization
+
+Implement:
+- Search-friendly product URLs.
+- Product metadata.
+- Page titles.
+- Meta descriptions.
+- Product structured data where appropriate.
+- Sitemap.
+- Robots.txt.
+
+---
+
+# 8. RESPONSIVE DESIGN
+
+The entire website must be responsive.
+
+Create optimized layouts for:
+
+1. Desktop computers.
+2. Laptops.
+3. Tablets.
+4. Android smartphones.
+5. iPhones.
+
+On mobile:
+- Use a compact header.
+- Keep search easily accessible.
+- Use a mobile-friendly category menu.
+- Display product cards in a clean two-column grid where appropriate.
+- Make buttons easy to tap.
+- Provide a convenient shopping cart shortcut.
+- Keep checkout forms simple.
+
+Do not simply shrink the desktop layout.
+
+Design a proper mobile shopping experience.
+
+---
+
+# 9. USER EXPERIENCE AND CONVERSION
+
+The website should guide visitors toward purchasing products.
+
+Prioritize:
+
+- Easy product discovery.
+- Clear product photography.
+- Visible prices.
+- Clear delivery information.
+- Simple checkout.
+- Trustworthy product descriptions.
+- Easy customer support.
+- Fast page loading.
+
+The main customer journey should be:
+
+TV BROADCAST → PRODUCT DEMONSTRATION → QR CODE SCAN → PRODUCT PAGE → ADD TO CART → CHECKOUT → ORDER CONFIRMATION → DELIVERY.
+
+Also support customers who visit directly through social media, search engines, or the website homepage.
+
+---
+
+# 10. IMPORTANT VISUAL DESIGN INSTRUCTIONS
+
+The homepage must look impressive but not crowded.
+
+Use this layout:
+
+1. Professional header with logo and search.
+2. Horizontal main navigation.
+3. Left-side category sidebar on desktop.
+4. Large orange-accented promotional hero banner.
+5. Four shopping benefits.
+6. Shop by Category.
+7. Today's Featured Products.
+8. Best Sellers.
+9. TV Featured Products.
+10. Today's Special Offers.
+11. How It Works.
+12. Customer trust section.
+13. Professional footer.
+
+Use consistent spacing, attractive product photography, subtle shadows, rounded corners, and clean borders.
+
+Use orange for primary calls to action.
+
+The website must have a recognizable Merkato TV identity on every page.
+
+---
+
+# 11. DEVELOPMENT WORKFLOW
+
+Please follow this workflow.
+
+### Step 1: Analyze the references
+
+Study the uploaded Merkato TV logo and the uploaded e-commerce layout screenshot.
+
+Use the first image for layout inspiration and the second image for official brand identity.
+
+### Step 2: Establish the design system
+
+Create the color palette, typography, navigation, buttons, cards, icons, and reusable components.
+
+### Step 3: Build the homepage
+
+Create the complete homepage first.
+
+### Step 4: Build all shopping pages
+
+Implement the product listing, categories, product details, QR code system, cart, checkout, customer account, and order tracking.
+
+### Step 5: Build Live TV
+
+Implement the video player and product demonstration experience.
+
+### Step 6: Build the administration system
+
+Implement product management, inventory, orders, TV programming, promotions, and QR code management.
+
+### Step 7: Connect the data layer
+
+Ensure that products, orders, customer information, and administrative changes persist using a suitable backend.
+
+### Step 8: Test the application
+
+Test:
+- Desktop layout.
+- Mobile layout.
+- Navigation.
+- Product search.
+- Product details.
+- QR code scanning.
+- Cart.
+- Checkout.
+- Order tracking.
+- Admin dashboard.
+- Product management.
+- Error handling.
+
+---
+
+# 12. FINAL INSTRUCTIONS
+
+I want a high-quality result.
+
+Do not create a generic template website.
+
+Do not make it look like a basic student project.
+
+Do not use the blue identity from the reference screenshot.
+
+Our orange brand identity must remain.
+
+Do not omit the QR code system.
+
+Do not create only a homepage and leave the other pages unfinished.
+
+Do not create buttons that do not work.
+
+Do not fill the website with meaningless placeholder content.
+
+Use realistic sample products relevant to Ethiopian customers, but make it clear that they are demonstration products until the business adds its actual inventory.
+
+Prioritize a polished, complete, professional user experience.
+
+**The final result should look like a serious Ethiopian television shopping and e-commerce company that could compete with established online retail brands.**
+
+Build the website with clean, reusable, maintainable code.
+
+If the entire application cannot be completed in one generation, implement it in logical stages without breaking the existing work. Preserve the design system and working functionality when continuing.
+
+**FINAL GOAL: Create a professional, trustworthy, modern, orange-branded Merkato TV Shopping platform that connects Ethiopian television viewers directly to online product purchasing through unique product QR codes.**
